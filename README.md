@@ -11,7 +11,7 @@
 | 一见倾心 | `yijianqingxin` | 12 | 5 | 十二张唯美过图图片 |
 | 仙逆 | `xian-ni` | 24 | 2 | 王林与仙逆群像主题 |
 | 绮月华裳 | `qiyue-huashang` | 24 | 2 | 绮月华裳成熟性感主题 |
-| 绮境芳华 | `qijing-fanghua` | 24 | 1 | 二十四张东方奇幻电影感成熟华裳主题 |
+| 绮境芳华 | `qijing-fanghua` | 24 | 2 | 二十四张东方奇幻电影感成熟华裳主题 |
 
 表格内容与 `themes/catalog.json` 对应。客户端以目录和各主题的 `manifest.json` 为准，不应从 README 推断资源版本。
 

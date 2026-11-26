@@ -1,5 +1,5 @@
 {
-  "version": "5",
+  "version": "6",
   "themes": [
     {
       "id": "yijianqingxin",
@@ -28,7 +28,7 @@
     {
       "id": "qijing-fanghua",
       "name": "绮境芳华",
-      "version": "1",
+      "version": "2",
       "description": "二十四张东方奇幻电影感成熟华裳主题",
       "imageCount": 24,
       "manifest": "qijing-fanghua/manifest.json"

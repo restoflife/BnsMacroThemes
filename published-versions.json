@@ -1,8 +1,9 @@
 {
-  "catalogVersion": "4",
+  "catalogVersion": "6",
   "themeVersions": {
     "yijianqingxin": "5",
     "xian-ni": "2",
-    "qiyue-huashang": "2"
+    "qiyue-huashang": "2",
+    "qijing-fanghua": "2"
   }
 }
